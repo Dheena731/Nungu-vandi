@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Nungu Vandi: a forgotten Tamil village toy, reimagined as a racing and battle experience." />
+    <title>Nungu Vandi · நுங்கு வண்டி</title>
+  </head>
+  <body>
+    <header class="topbar" id="top">
+      <a class="brand" href="#top" aria-label="Nungu Vandi home">
+        <span class="brand-ta">நுங்கு வண்டி</span>
+        <span class="brand-en">NUNGU VANDI</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#origin">Story</a>
+        <a href="#assembly">Build</a>
+        <a href="#modes">Modes</a>
+        <a href="#garage">Garage</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="btn btn-ghost" id="settings-btn" type="button" aria-haspopup="dialog" aria-controls="settings">Settings</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- 01 Hero -->
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero-canvas" id="hero-canvas" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">Working title · Desktop browser game</p>
+          <h1 id="hero-title">
+            <span class="ta">நுங்கு வண்டி</span>
+            <span class="en">Nungu Vandi</span>
+          </h1>
+          <p class="lede">A forgotten village toy, reimagined as a competitive racing and battle experience.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#modes">Play Game</a>
+            <button class="btn btn-outline" id="trailer-btn" type="button" aria-haspopup="dialog" aria-controls="trailer">Watch Trailer</button>
+          </div>
+          <p class="fine">Playable prototype · V2 online multiplayer coming later</p>
+        </div>
+        <a class="scroll-cue" href="#origin" aria-label="Scroll to story">Scroll</a>
+      </section>
+
+      <!-- 02 Origin -->
+      <section class="section origin" id="origin" aria-labelledby="origin-title">
+        <p class="eyebrow">02 · Origin</p>
+        <h2 id="origin-title">Everyone ate the fruit. He saw the shell.</h2>
+        <div class="origin-steps">
+          <figure class="step" data-step="palm"><span class="step-num">1</span><h3>Palm</h3><p>Sunrise on the palmyra. A worker climbs and cuts the bunches down.</p></figure>
+          <figure class="step" data-step="fruit"><span class="step-num">2</span><h3>Fresh fruit</h3><p>Ice apples in the summer shade. Families laugh and eat.</p></figure>
+          <figure class="step" data-step="shell"><span class="step-num">3</span><h3>Discarded shell</h3><p>Empty shells thrown onto a pile. Then one is picked up and turned in a hand.</p></figure>
+          <figure class="step" data-step="discovery"><span class="step-num">4</span><h3>Discovery</h3><p>A memory returns. Two shells, one stick, and a childhood toy begins again.</p></figure>
+        </div>
+      </section>
+
+      <!-- 03 Assembly + 04 Exploded (shared 3D scene) -->
+      <section class="section assembly" id="assembly" aria-labelledby="assembly-title">
+        <div class="assembly-grid">
+          <div class="assembly-copy">
+            <p class="eyebrow">03 · Assembly &amp; 04 · Exploded view</p>
+            <h2 id="assembly-title">Scroll to build it. Scroll back to take it apart.</h2>
+            <p>Each part of the Vandi moves to its mount point and locks into place. Reverse the scroll to separate the shell, rod, axle and wheels.</p>
+            <ul class="part-list" id="part-list" aria-live="polite">
+              <li data-part="rod"><strong>Guide rod</strong> · long wood or bamboo stick that steers the wheels</li>
+              <li data-part="axle"><strong>Axle</strong> · transverse connector between the wheels</li>
+              <li data-part="wheelL"><strong>Left wheel</strong> · hollow palm-fruit shell</li>
+              <li data-part="wheelR"><strong>Right wheel</strong> · hollow palm-fruit shell</li>
+              <li data-part="grip"><strong>Grip shell</strong> · handheld shell at the player end</li>
+            </ul>
+            <p class="hint">Hover or tap a part to inspect it. Reduced-motion mode shows the parts without animation.</p>
+          </div>
+          <div class="assembly-stage">
+            <div class="assembly-canvas" id="assembly-canvas" role="img" aria-label="3D model of the Nungu Vandi that assembles as you scroll"></div>
+            <div class="assembly-readout" id="assembly-readout" aria-live="polite">Assembled 0%</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 Modes & tracks -->
+      <section class="section modes" id="modes" aria-labelledby="modes-title">
+        <p class="eyebrow">05 · Modes &amp; tracks</p>
+        <h2 id="modes-title">Race or battle. Two roads and a playground.</h2>
+        <div class="mode-grid">
+          <article class="mode-card">
+            <div class="mode-art art-village" aria-hidden="true"></div>
+            <h3>Village Road</h3>
+            <p>Red soil, gravel and sprinkled water patches. Balance and recovery matter.</p>
+            <span class="tag">Race · vs AI</span>
+          </article>
+          <article class="mode-card">
+            <div class="mode-art art-tarmac" aria-hidden="true"></div>
+            <h3>Tarmac Circuit</h3>
+            <p>A fictional F1-inspired clean tar circuit. Controlled slides and high-speed turning.</p>
+            <span class="tag">Race · vs AI</span>
+          </article>
+          <article class="mode-card">
+            <div class="mode-art art-playground" aria-hidden="true"></div>
+            <h3>Playground Battle</h3>
+            <p>Fight in the village playground. The victory rule is revealed by card after you lock your build.</p>
+            <span class="tag">Battle · vs AI</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- 06 Garage entry -->
+      <section class="section garage" id="garage" aria-labelledby="garage-title">
+        <div class="garage-copy">
+          <p class="eyebrow">06 · Garage</p>
+          <h2 id="garage-title">Build it your way. Unlock parts with earned coins.</h2>
+          <p>Wheel count, shell size, rod length and grip change how the Vandi handles, survives and hits. Lighter builds are faster; heavier builds survive impacts. No single build is best.</p>
+          <div class="stat-table" role="table" aria-label="Example build trade-offs">
+            <div class="stat-row stat-head" role="row"><span role="columnheader">Build</span><span role="columnheader">Speed</span><span role="columnheader">Handling</span><span role="columnheader">Impact</span><span role="columnheader">Durability</span></div>
+            <div class="stat-row" role="row"><span role="cell">Speed · 2 wheels</span><span role="cell">95</span><span role="cell">90</span><span role="cell">35</span><span role="cell">35</span></div>
+            <div class="stat-row" role="row"><span role="cell">Balanced · 4 wheels</span><span role="cell">72</span><span role="cell">75</span><span role="cell">72</span><span role="cell">70</span></div>
+            <div class="stat-row" role="row"><span role="cell">Tank · heavy</span><span role="cell">42</span><span role="cell">48</span><span role="cell">95</span><span role="cell">95</span></div>
+          </div>
+          <p class="fine">Illustrative ratings (0–100), not measured values.</p>
+        </div>
+        <div class="garage-stage" id="garage-stage" aria-hidden="true"></div>
+      </section>
+
+      <!-- 07 Final CTA -->
+      <section class="section final" id="cta" aria-labelledby="cta-title">
+        <p class="eyebrow">07 · Begin</p>
+        <h2 id="cta-title">என்ன… மறுபடியும் ஒரு ரவுண்டு போகலாமா?</h2>
+        <p class="en-sub">So… shall we go for another round?</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#modes">Start Game</a>
+          <button class="btn btn-outline" id="trailer-btn-2" type="button" aria-haspopup="dialog" aria-controls="trailer">Watch Trailer</button>
+        </div>
+        <p class="fine">Online multiplayer is coming in V2 · desktop browser first</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Nungu Vandi · prototype landing · working title</span>
+      <span>Reference photos are internal design evidence only.</span>
+    </footer>
+
+    <!-- Trailer modal -->
+    <div class="modal" id="trailer" role="dialog" aria-modal="true" aria-labelledby="trailer-heading" hidden>
+      <div class="modal-box">
+        <header class="modal-head">
+          <h2 id="trailer-heading">Origin trailer</h2>
+          <button class="btn btn-ghost" type="button" data-close>Close</button>
+        </header>
+        <div class="trailer-screen" id="trailer-screen">
+          <p class="trailer-line" id="trailer-line">நுங்கு வண்டி · Remember? As kids, we ran through every street with this toy.</p>
+        </div>
+        <div class="trailer-controls">
+          <button class="btn btn-outline" id="trailer-play" type="button">Play</button>
+          <button class="btn btn-outline" id="trailer-mute" type="button" aria-pressed="false">Mute</button>
+          <button class="btn btn-outline" id="trailer-subs" type="button" aria-pressed="true">Subtitles on</button>
+          <button class="btn btn-outline" id="trailer-skip" type="button">Skip</button>
+        </div>
+        <p class="fine">The cinematic trailer is in production. This preview plays the planned voice-over lines as on-screen subtitles.</p>
+      </div>
+    </div>
+
+    <!-- Settings -->
+    <div class="modal" id="settings" role="dialog" aria-modal="true" aria-labelledby="settings-heading" hidden>
+      <div class="modal-box">
+        <header class="modal-head">
+          <h2 id="settings-heading">Settings</h2>
+          <button class="btn btn-ghost" type="button" data-close>Close</button>
+        </header>
+        <label class="setting"><input type="checkbox" id="opt-reduced" /> Reduced motion (no scroll animation)</label>
+        <label class="setting"><input type="checkbox" id="opt-subs" checked /> Subtitles</label>
+        <label class="setting">Camera shake <input type="range" id="opt-shake" min="0" max="100" value="60" /></label>
+        <label class="setting">Volume <input type="range" id="opt-volume" min="0" max="100" value="70" /></label>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

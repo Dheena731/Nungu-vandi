@@ -1,0 +1,68 @@
+{
+  "id": "nungu-vandi-original-score-study-v1",
+  "status": "original-instrumental-editorial-study",
+  "title": "Another Run — original instrumental study",
+  "durationSeconds": 72,
+  "sampleRate": 22050,
+  "channels": 1,
+  "encoding": "PCM signed 16-bit little-endian WAV",
+  "file": "origin-score-study.wav",
+  "bytes": 3175244,
+  "sha256": "b21f3611ac5990d0edde76c201402cbccbfc70232fdbb6bd21f758f6db33e9e9",
+  "peak": 0.295298,
+  "rms": 0.06696,
+  "source": "Project-authored composition and deterministic synthesis; no imported tune, recording or sample.",
+  "compositionSource": "src/cinematic/score-data.ts",
+  "transportSource": "src/cinematic/score.ts",
+  "generator": "tools/export-score.mjs",
+  "regenerate": "node --experimental-strip-types tools/export-score.mjs",
+  "noteCount": 96,
+  "playback": "Off by default; explicit gesture opt-in; volume, pause and absolute seeking; bounded source count.",
+  "narrationIncluded": false,
+  "tamilVoiceIncluded": false,
+  "externalAudioAssets": [],
+  "stages": [
+    {
+      "start": 0,
+      "end": 8,
+      "label": "Harvest",
+      "direction": "Sparse warm plucks and an open fifth."
+    },
+    {
+      "start": 8,
+      "end": 18,
+      "label": "Discard",
+      "direction": "Lower register, space and a descending phrase."
+    },
+    {
+      "start": 18,
+      "end": 28,
+      "label": "Discovery",
+      "direction": "An airy melody enters gently."
+    },
+    {
+      "start": 28,
+      "end": 42,
+      "label": "Assembly",
+      "direction": "A small pulse and repeating plucked figures."
+    },
+    {
+      "start": 42,
+      "end": 54,
+      "label": "Run",
+      "direction": "A brighter variation with restrained percussion."
+    },
+    {
+      "start": 54,
+      "end": 66,
+      "label": "Legacy",
+      "direction": "The pulse falls away and the melody softens."
+    },
+    {
+      "start": 66,
+      "end": 72,
+      "label": "Invitation",
+      "direction": "An open resolution fades into silence."
+    }
+  ]
+}

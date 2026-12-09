@@ -1,0 +1,20 @@
+{
+  "id": "nungu-original-v1",
+  "file": "original-v1.glb",
+  "bytes": 499952,
+  "sha256": "20dc45b163d9eb0b9819111e38a639a6615fc0d6fc58e94b1a380af2a39184eb",
+  "source": "tools/export-toy.mjs",
+  "geometrySource": "src/game/vehicle/model.ts",
+  "provenance": "Original project geometry and algorithmically baked textures. No reference photographs redistributed.",
+  "license": "Project-owned source; Three.js MIT notices retained in dependencies.",
+  "status": "Production candidate, proportions and traditional fastening pending review.",
+  "units": "metres",
+  "forward": "-Z",
+  "wheelAxis": "X",
+  "build": {
+    "wheels": "shell-natural",
+    "rod": "rod-wood",
+    "axle": "axle-narrow",
+    "frame": "frame-two"
+  }
+}

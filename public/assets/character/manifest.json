@@ -1,0 +1,52 @@
+{
+  "id": "nungu-vandi-original-adult-candidate",
+  "version": 2,
+  "status": "original-skeletal-candidate",
+  "productionApproved": false,
+  "created": "2026-12-08",
+  "authoring": "Original project-authored parametric TypeScript geometry, semantic bones and skin weights created for Nungu Vandi.",
+  "source": "src/game/render/adult-rig.ts",
+  "runtimeFormat": "Source-generated THREE.SkinnedMesh in gameplay; matching binary glTF 2.0 export preserves skin, joints, weights and embedded materials for editing/handoff.",
+  "externalAssetSources": [],
+  "externalAssetLicensesRequired": false,
+  "dependencyNote": "Rendering uses the project's existing Three.js dependency under its own package license; no third-party character, texture, rig or animation files are included.",
+  "coordinates": {
+    "units": "metres",
+    "up": "+Y",
+    "forward": "-Z",
+    "origin": "soles at ground centre"
+  },
+  "nominalHeightMetres": 1.72,
+  "bindPose": "upright relaxed arms, identity bone rotations, explicit parent-local rest positions",
+  "semanticRig": "hips, spine, chest, neck, head, left/right upper arm, forearm, hand and hand end; left/right upper leg, lower leg, foot and toe",
+  "materials": "Original plain shirt with hems and pocket, trousers, rounded footwear with soles/laces, skin, cropped hair and simple facial features; no image textures",
+  "geometryRevision": "Rounded tapered footwear, curved palms and simple individual fingers, garment hems/pocket and improved trouser overlap. Preserves the adult 21-bone hierarchy and contact lengths.",
+  "storyVariants": {
+    "source": "src/game/render/story-rig.ts",
+    "status": "original-unapproved-story-candidates",
+    "runtimeFormat": "Source-generated independent THREE.SkinnedMesh instances; no separate worker/child binary exports or authored animation clips are supplied.",
+    "worker": {
+      "nominalHeightMetres": 1.72,
+      "proportions": "adult"
+    },
+    "child": {
+      "nominalHeightMetres": 1.05,
+      "proportions": "child-specific piecewise anatomy; shortened torso/limbs, relatively larger head, narrower shoulders; actor root scale remains 1"
+    },
+    "sourceSHA256": "3e6283f1e76f711f7de76acc022fc7e0ddbffb9034f0d3eddd7151dc219a2051"
+  },
+  "limitations": [
+    "Parametric stitched surfaces are an integration candidate, not finished production topology or realistic anatomy.",
+    "No authored animation clips, final garment design, face rig or articulated fingers are supplied.",
+    "Runtime poses, grip IK and foot-contact logic are code-generated and require continuing browser review; no authored animation clips are supplied.",
+    "No claim that this is a downloaded Quaternius Regular rig or another external character."
+  ],
+  "runtimeExport": "adult-v1.glb",
+  "bytes": 982728,
+  "sha256": "42b554ffaa511444b6e028e945a1ec43b4d9b9d8fe688f0795f24b672da8677a",
+  "exporterSource": "tools/export-character.mjs",
+  "runtimeExportUsed": false,
+  "authoredAnimationClips": 0,
+  "sourceSHA256": "8c3f11edfdaf75b435a9f39915227fb2f7cb62a55cf86430e72dbd0004c45eb9",
+  "exporterSHA256": "6340dbf0dc125377fe40973ced4c01dd702f08f4211546c400bd0a347f71b8d6"
+}

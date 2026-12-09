@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "village-frontage-v1",
+      "name": "Village frontage and shaded veranda",
+      "status": "Original procedural visual candidate; integration and art review pending",
+      "implementation": "src/game/render/village-frontage.ts",
+      "format": "Runtime Three.js geometry; no external model or texture files",
+      "units": "metres",
+      "frontAxis": "+Z",
+      "localBounds": { "min": [-3.2, 0, -2.2], "max": [3.2, 3.8, 3.4] },
+      "collision": "none",
+      "provenance": "Created for the Nungu Vandi project using original procedural geometry and material parameters. The master design brief informs the quiet plaster, terracotta, wood and earth direction; reference photographs are not embedded, traced or redistributed.",
+      "thirdPartyAssets": [],
+      "licensingNote": "Project-created candidate. No external asset licences are asserted; choose the project distribution licence before release.",
+      "constraints": [
+        "Decorative frontage only; does not define or alter gameplay colliders, ground surfaces, obstacles or arena rules.",
+        "Keep the complete bounding volume outside the playable practice yard when integrating.",
+        "Do not treat generic architectural details as a verified historical village reconstruction.",
+        "No signs, lettering, logos, religious symbols or sourced cultural artwork are included.",
+        "Separate calls own separate resources; dispose each candidate through its idempotent dispose method."
+      ]
+    }
+  ]
+}
